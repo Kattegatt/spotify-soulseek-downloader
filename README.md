@@ -1,6 +1,6 @@
-# FSD Downloader
+# SS Downloader
 
-FSD Downloader is a desktop app that reads your Spotify playlists, searches
+SS Downloader is a desktop app that reads your Spotify playlists, searches
 Soulseek for matching audio files, and tags completed downloads with Spotify
 metadata. The app shows playlists whose names start with `dl`, such as
 `dl - Synthwave` or `DL Jazz`. The prefix is case-insensitive and leading
@@ -41,9 +41,9 @@ repository directory.
 
 1. In the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard),
    create or open an app with Web API access. In the app settings, add
-   `http://127.0.0.1:8888/callback` as a Redirect URI and save it. If FSD
+   `http://127.0.0.1:8888/callback` as a Redirect URI and save it. If SS
    Downloader displays a different URI in **Settings**, use that exact value.
-2. Copy the Spotify app's **Client ID** into FSD Downloader's **Settings**.
+2. Copy the Spotify app's **Client ID** into SS Downloader's **Settings**.
    Leave **Client Secret** blank. The app authenticates using PKCE.
 3. Enter your Soulseek username and password, select a download folder, and
    click **Save Settings**.
@@ -60,7 +60,7 @@ Credentials are stored in the system keyring. Local preferences are stored in
 ## Download tracks
 
 1. In Spotify, create or rename a playlist so its name starts with `dl`.
-2. In FSD Downloader, click **Refresh** and select the playlist.
+2. In SS Downloader, click **Refresh** and select the playlist.
 3. Check the tracks you want and click **Download Checked**, or click
    **Download All** to queue the entire playlist.
 4. Follow progress in the download queue. Files are saved in a subfolder named

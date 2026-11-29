@@ -9,7 +9,7 @@ description = "Download lossless matches for Spotify playlists whose names begin
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "FSD Downloader contributors" }]
+authors = [{ name = "SS Downloader contributors" }]
 dependencies = [
   "aioslsk>=1.6.3,<2",
   "aiohttp>=3.10,<4",

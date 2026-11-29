@@ -1,4 +1,4 @@
-"""FSD Downloader application package."""
+"""SS Downloader application package."""
 
 from .models import DownloadState, Playlist, Track
 

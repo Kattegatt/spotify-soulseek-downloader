@@ -6,7 +6,7 @@
 
 ## 1. Executive Summary & Objectives
 
-**FSD Downloader** is a minimalist desktop utility that bridges a user's Spotify library with quality-ranked audio files available on the Soulseek peer-to-peer network.
+**SS Downloader** is a minimalist desktop utility that bridges a user's Spotify library with quality-ranked audio files available on the Soulseek peer-to-peer network.
 
 ### Core Value Proposition:
 
@@ -127,7 +127,7 @@ ightarrow$ `COMPLETED` / `FAILED`.
    - Output Directory Picker.
    - Maximum Parallel Downloads (Slider: 1 - 5).
 3. **Playlists Screen:**
-   - Left Pane: Filtered `FSD` Playlists (displays total tracks count, refresh button).
+   - Left Pane: Filtered `dl` playlists (displays total tracks count, refresh button).
    - Center Table:
      - Columns: `[ ]` (Checkbox), `Title`, `Artist`, `Album`, `Duration`, `Status`, `Speed`, `Progress`, `Details / Reason`.
    - Bottom Bar:

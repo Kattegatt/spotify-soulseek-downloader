@@ -1,4 +1,4 @@
-"""Responsive PyQt6 interface for FSD Downloader."""
+"""Responsive PyQt6 interface for SS Downloader."""
 
 from __future__ import annotations
 
@@ -253,7 +253,7 @@ class MainWindow(QMainWindow):
         self._unread_credentials: set[str] = set()
         self._settings_cards_stacked: bool | None = None
 
-        self.setWindowTitle("FSD Downloader")
+        self.setWindowTitle("SS Downloader")
         application = QApplication.instance()
         if application is not None:
             application.setPalette(_light_palette())
@@ -283,7 +283,7 @@ class MainWindow(QMainWindow):
         header_layout.setContentsMargins(24, 14, 24, 14)
         title_column = QVBoxLayout()
         title_column.setSpacing(1)
-        title = QLabel("FSD Downloader")
+        title = QLabel("SS Downloader")
         title.setObjectName("appTitle")
         subtitle = QLabel("Spotify playlists, quality-first Soulseek downloads")
         subtitle.setObjectName("appSubtitle")
@@ -392,7 +392,7 @@ class MainWindow(QMainWindow):
             QLabel(
                 "1. Add your Spotify and Soulseek credentials in Settings.\n"
                 "2. Log in, then refresh playlists beginning with dl.\n"
-                "3. Select tracks and let FSD find, download, and tag the best-quality matches."
+                "3. Select tracks and let SS Downloader find, download, and tag the best-quality matches."
             )
         )
         self.dashboard_details = QLabel("No downloads have been queued in this session.")
@@ -616,7 +616,7 @@ class MainWindow(QMainWindow):
         spotify_layout.addLayout(spotify_form)
         spotify_note = QLabel(
             "Add the exact Redirect URI shown above to your app in Spotify Developer "
-            "Dashboard. FSD uses loopback PKCE login, so Client Secret is optional."
+            "Dashboard. SS Downloader uses loopback PKCE login, so Client Secret is optional."
         )
         spotify_note.setWordWrap(True)
         spotify_note.setProperty("muted", True)
@@ -695,7 +695,7 @@ class MainWindow(QMainWindow):
         preferences_title.setObjectName("sectionTitle")
         preferences_layout.addWidget(preferences_title)
         preferences_note = QLabel(
-            "Tune how FSD finds the best-quality match and how many transfers it runs at once."
+            "Tune how SS Downloader finds the best-quality match and how many transfers it runs at once."
         )
         preferences_note.setWordWrap(True)
         preferences_note.setProperty("muted", True)
@@ -832,7 +832,7 @@ class MainWindow(QMainWindow):
             _settings_label(
                 "Search Timeout",
                 "The maximum wait for Soulseek search activity, queue movement, or "
-                "transfer progress before FSD reports a timeout.",
+                "transfer progress before SS Downloader reports a timeout.",
                 "searchTimeoutHelpButton",
             ),
             self.search_timeout_input,
@@ -840,7 +840,7 @@ class MainWindow(QMainWindow):
         form.addRow(
             _settings_label(
                 "Audio Formats",
-                "Choose every format FSD may download. FLAC and WAV are lossless; "
+                "Choose every format SS Downloader may download. FLAC and WAV are lossless; "
                 "MP3, M4A, OGG, and OPUS may be lossy. Matching candidates that pass "
                 "your filters are ranked by audio quality before peer speed.",
                 "audioFormatsHelpButton",

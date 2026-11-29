@@ -1,4 +1,4 @@
-"""PyQt6 user-interface components for FSD Downloader."""
+"""PyQt6 user-interface components for SS Downloader."""
 
 from .main_window import MainWindow
 from .widgets import HelpButton, StatusBadge, TrackProgressBar, TrackSelectionCheckBox

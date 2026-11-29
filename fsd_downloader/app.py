@@ -86,7 +86,7 @@ async def run_application(app: QApplication, window: MainWindow | None = None) -
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    """Launch FSD Downloader with one event loop for Qt and asyncio."""
+    """Launch SS Downloader with one event loop for Qt and asyncio."""
 
     logging.basicConfig(
         level=logging.INFO,
@@ -94,8 +94,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     )
     qt_argv = list(argv) if argv is not None else sys.argv
     app = QApplication.instance() or QApplication(qt_argv)
-    QCoreApplication.setOrganizationName("FSD Downloader")
-    QCoreApplication.setApplicationName("FSD Downloader")
+    QCoreApplication.setOrganizationName("SS Downloader")
+    QCoreApplication.setApplicationName("SS Downloader")
     QCoreApplication.setApplicationVersion("1.0.0")
     try:
         return int(qasync_run(run_application(app)))

@@ -1,4 +1,4 @@
-"""Asynchronous download queue orchestration for FSD Downloader.
+"""Asynchronous download queue orchestration for SS Downloader.
 
 The manager deliberately depends on the small public interfaces exposed by the
 matcher, Soulseek service, and tagger.  This keeps network implementation

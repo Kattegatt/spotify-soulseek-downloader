@@ -1,4 +1,4 @@
-"""Small reusable widgets used by the FSD Downloader interface."""
+"""Small reusable widgets used by the SS Downloader interface."""
 
 from __future__ import annotations
 
