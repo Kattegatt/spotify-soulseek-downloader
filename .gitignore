@@ -1,0 +1,20 @@
+.DS_Store
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+
+# Local settings and credentials
+.env
+.env.*
+.fsd_downloader/
+settings.json
+.cache
+.cache-*
+*.key
+*.pem

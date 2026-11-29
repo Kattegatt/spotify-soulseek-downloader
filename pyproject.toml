@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fsd-downloader"
+version = "1.0.0"
+description = "Download lossless matches for Spotify playlists whose names begin with dl."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "FSD Downloader contributors" }]
+dependencies = [
+  "aioslsk>=1.6.3,<2",
+  "aiohttp>=3.10,<4",
+  "keyring>=25,<26",
+  "mutagen>=1.47,<2",
+  "PyQt6>=6.7,<7",
+  "qasync>=0.27,<1",
+  "rapidfuzz>=3.9,<4",
+  "spotipy>=2.24,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.4,<10",
+  "pytest-asyncio>=1.4,<2",
+]
+
+[project.scripts]
+fsd-downloader = "fsd_downloader.app:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["fsd_downloader"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
